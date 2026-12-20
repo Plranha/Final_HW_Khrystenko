@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/a5afd0a94d37/HW3_Христенко
+plugins: huggingface_hub-2.8.0, langsmith-0.18.0, anyio-4.14.2
+collecting ... collected 11 items
+
+test_mcp_server.py::test_registered_tools PASSED                         [  9%]
+test_mcp_server.py::test_weather PASSED                                  [ 18%]
+test_mcp_server.py::test_invalid_weather PASSED                          [ 27%]
+test_mcp_server.py::test_flights PASSED                                  [ 36%]
+test_mcp_server.py::test_hotels PASSED                                   [ 45%]
+test_mcp_server.py::test_budget PASSED                                   [ 54%]
+test_mcp_server.py::test_book_without_approval PASSED                    [ 63%]
+test_mcp_server.py::test_book_approved_and_invalid PASSED                [ 72%]
+test_mcp_server.py::test_resource PASSED                                 [ 81%]
+test_mcp_server.py::test_prompt PASSED                                   [ 90%]
+test_mcp_server.py::test_stdio_mcp_adapter PASSED                        [100%]
+
+=============================== warnings summary ===============================
+../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 11 passed, 2 warnings in 6.66s ========================
